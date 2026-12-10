@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Javascript DOM Basics </title>
+<style>
+body {
+    background-color: light blue;
+    font-family:Arial;
+    text-align :center;
+}
+button {
+    background-color: light green;
+    color: white;
+    padding: 10px;
+}
+</style>
+</head>
+</html>
+</body>
+</h1>Modern Javascript Dom Basics</h1>
+<p id ="message">Welcome to Javascript Dom Basics!</p>
+<button id="btn">Click me</button>
+<script>
+let button = document.querySelector("#btn");
+let message =document.querySelector("#message");
+button.addEventListener("click", function() {
+message.innerHTML = "Javascript is Working!";
+});
+</script>
+</body>
+</html>
